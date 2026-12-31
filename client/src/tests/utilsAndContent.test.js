@@ -4,6 +4,8 @@ import { paths } from '../utils/routes.js';
 import { COURSE_SLUGS, getCourse } from '../data/courseContent.js';
 import { getAllChapters } from '../data/courseHelpers.js';
 import { FREE_WINDOW_PREVIEW_PARTS, isChapterAccessible } from '../utils/freeWindowAccess.js';
+import { getGuideBySlug } from '../data/tradeGuides.js';
+import { getTradeSlugFromLandingKey } from '../utils/freePracticeLanding.js';
 
 describe('formatters', () => {
   it('formats cents to CAD currency string properly', () => {
@@ -26,6 +28,15 @@ describe('routes', () => {
     expect(paths.tradeGuide('welder-456a')).toBe('/trades/welder-456a-red-seal');
     expect(paths.practiceTest('carpenter-403a')).toBe('/practice-tests/carpenter-403a');
     expect(paths.mockExam('autoservtech-310s')).toBe('/practice-tests/autoservtech-310s/mock-exam');
+  });
+});
+
+describe('free practice landing routes', () => {
+  it.each(['steamfitter', 'machinist'])('resolves %s to an existing trade guide', (landingKey) => {
+    const tradeSlug = getTradeSlugFromLandingKey(landingKey);
+
+    expect(tradeSlug).toBe(landingKey);
+    expect(getGuideBySlug(tradeSlug)).not.toBeNull();
   });
 });
 

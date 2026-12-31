@@ -8,8 +8,10 @@ export const FREE_PRACTICE_LANDING_TRADES = {
   cook: 'cook',
   electrician: 'construction-electrician',
   hairstylist: 'hairstylist',
+  machinist: 'machinist',
   plumber: 'plumber',
   'refrigeration-air-conditioning-mechanic': 'refrigeration-air-conditioning-mechanic',
+  steamfitter: 'steamfitter',
   welder: 'welder',
 };
 

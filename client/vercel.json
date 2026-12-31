@@ -1,3 +1,35 @@
 {
+  "redirects": [
+    {
+      "source": "/trades/steamfitter-pipefitter",
+      "destination": "/trades/steamfitter",
+      "permanent": true
+    },
+    {
+      "source": "/practice-tests/steamfitter-pipefitter",
+      "destination": "/practice-tests/steamfitter",
+      "permanent": true
+    },
+    {
+      "source": "/steamfitter-pipefitter-red-seal-practice-questions",
+      "destination": "/steamfitter-red-seal-practice-questions",
+      "permanent": true
+    },
+    {
+      "source": "/trades/autoservtech-red-seal",
+      "destination": "/trades/automotive-service-technician-red-seal",
+      "permanent": true
+    },
+    {
+      "source": "/trades/steamfitter-pipefitter-red-seal",
+      "destination": "/trades/steamfitter-red-seal",
+      "permanent": true
+    },
+    {
+      "source": "/guides/steamfitter-pipefitter",
+      "destination": "/guides/steamfitter",
+      "permanent": true
+    }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
